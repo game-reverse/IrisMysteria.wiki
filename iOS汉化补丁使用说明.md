@@ -4,13 +4,16 @@
 - 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似：
 ---
 ## 1. 添加配置链接
-### Quantumult X（左图）：  ### 
+### Quantumult X（左图）：  
 点击右下角图标，启用“重写”和“MitM”，在“重写”的“引用”处填入链接：  
 https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult_X-imys.conf  
 _此项操作仅追加配置，不会替换原有配置_  
 ### Quantumult（右图）：  
-设置-编辑配置文件，浏览器打开以下链接，将英文内容复制到配置文件结尾
+设置-编辑配置文件，浏览器打开以下链接，将英文内容复制到配置文件结尾  
 https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult-imys.txt  
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/1.PNG" width="200">
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/2.PNG" width="200">
+
 ### 
 ---
 ## 2、配置证书：
@@ -25,7 +28,10 @@ _该证书由代理软件生成，仅用于该汉化补丁，不会获取其他�
 _以下操作基于iOS 13.4.1，低版本或高版本系统可能存在差异_
 * 左图：返回桌面，进入系统设置-通用-描述文件（靠下）-刚才下载的证书-右上角安装。直到显示已验证（绿色）
 * 右图：之后进入系统设置-通用-关于本机-证书信任设置（最下面）-将刚才的证书勾选信任
-* 返回Quantumult系列软件，应显示“证书已安装已信任”
+* 返回Quantumult系列软件，应显示“证书已安装已信任”  
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/3.PNG" width="200">
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/4.PNG" width="200">
+
 ---
 ## 4、测试：
 * 进入Safari（或其他浏览器），输入  
