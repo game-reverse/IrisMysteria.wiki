@@ -1,7 +1,7 @@
 # 以下是iOS（未越狱）汉化补丁说明：
 - 本补丁采用链接重定向原理，如果您的代理软件不支持Url Rewrite或Https解密，可能无法使用本补丁
-- 推荐使用Quantumult、QuantumultX、Surge等，Shadowrocket在Https解密部分并不稳定，有小概率无法正常使用。
-- 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似：
+- 推荐使用Quantumult、QuantumultX、Surge等，Shadowrocket在Https解密部分并不稳定，有小概率无法正常使用
+- 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似
 ---
 ## 1. 添加配置链接
 ### Quantumult X（左图）：  
@@ -47,3 +47,4 @@ https://adweimk.cdn.aimia.dmmgames.com/12345678_9/assetbundle/iOS/scenarios/
 * 此补丁不需要一次性下载所有图片数据
 * 如果第4步测试通过，游戏内加载资源失败，请清除第一步新增的配置，并重复第一步
 * 本文档或汉化补丁会不定期更新
+* 如有任何问题，或提供其他软件的教程，请提出issue
