@@ -1,6 +1,7 @@
 # 以下是iOS（未越狱）汉化补丁说明：
 - 本补丁采用链接重定向原理，如果您的代理软件不支持Url Rewrite或Https解密，可能无法使用本补丁
 - 推荐使用Quantumult、QuantumultX、Surge等，Shadowrocket在Https解密部分并不稳定，有小概率无法正常使用
+- 如果使用QuantumultX，请确保通过其正版验证，即共享账号下载的QuantumultX将无法使用Url Rewrite和Https解密，Quantumult无此问题
 - 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似
 ---
 ## 1. 添加配置链接
