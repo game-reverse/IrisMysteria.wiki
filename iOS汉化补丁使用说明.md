@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult-imys
 
 ### 
 ---
-## 2、配置证书：
+## 2、生成并配置证书：
 ### Quantumult X：   
 点击MitM下的“生成证书”以生成一个新证书  
 再点击“配置证书”，允许下载该证书
