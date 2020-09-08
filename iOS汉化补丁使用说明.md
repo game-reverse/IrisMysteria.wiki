@@ -3,7 +3,7 @@
 * 推荐使用Quantumult、QuantumultX、Surge等，Shadowrocket在Https解密部分并不稳定，有小概率无法正常使用
 * 如果使用QuantumultX，请确保通过其正版验证，即共享账号下载的QuantumultX将无法使用Url Rewrite和Https解密，Quantumult无此问题
 * 配置过程中有疑惑或困难，请查阅本wiki的疑难解答页面
-* 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似
+* 以下是Quantumult系列配置教程，较复杂，请耐心看完。其他软件配置过程有所不同，原理类似
 ---
 ## 1、生成并配置证书：
 ### Quantumult X：   
