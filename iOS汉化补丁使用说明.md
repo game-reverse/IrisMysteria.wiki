@@ -5,7 +5,26 @@
 * 配置过程中有疑惑或困难，请查阅本wiki的疑难解答页面
 * 以下是Quantumult系列配置教程，其他软件配置过程有所不同，原理类似
 ---
-## 1. 添加配置链接
+## 1、生成并配置证书：
+### Quantumult X：   
+点击MitM下的“生成证书”以生成一个新证书  
+再点击“配置证书”，允许下载该证书
+### Quantumult：  
+进入Https解密，打开开关，点击“生成密钥及证书”，右上角保存，允许下载描述文件
+### 
+---
+## 2、信任证书：
+_该证书由代理软件生成，仅用于该汉化补丁，不会获取其他任何数据_  
+_以下操作基于iOS 13.4.1，低版本或高版本系统可能存在差异_  
+_如果此步骤失败，有可能提示“MitM所需证书未安装，链接已断开”，导致无法正常使用quantumult主要功能_
+* 左图：返回桌面，进入系统设置-通用-描述文件（靠下）-刚才下载的证书-右上角安装。直到显示已验证（绿色）
+* 右图：之后进入系统设置-通用-关于本机-证书信任设置（最下面）-将刚才的证书勾选信任
+* 返回Quantumult系列软件，应显示“证书已安装已信任”  
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/3.PNG" width="200">
+<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/4.PNG" width="200">
+
+---
+## 3. 添加配置链接
 ### Quantumult X（左图）：  
 点击右下角图标，启用“重写”和“MitM”，在“重写”的“引用”处填入链接：  
 https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult_X-imys.conf  
@@ -17,24 +36,6 @@ https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult-imys
 <img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/2.PNG" width="200">
 
 ### 
----
-## 2、生成并配置证书：
-### Quantumult X：   
-点击MitM下的“生成证书”以生成一个新证书  
-再点击“配置证书”，允许下载该证书
-### Quantumult：  
-进入Https解密，打开开关，点击“生成密钥及证书”，右上角保存，允许下载描述文件
-### 
----
-## 3、信任证书：
-_该证书由代理软件生成，仅用于该汉化补丁，不会获取其他任何数据_  
-_以下操作基于iOS 13.4.1，低版本或高版本系统可能存在差异_  
-_如果此步骤失败，有可能提示“MitM所需证书未安装，链接已断开”，导致无法正常使用quantumult主要功能_
-* 左图：返回桌面，进入系统设置-通用-描述文件（靠下）-刚才下载的证书-右上角安装。直到显示已验证（绿色）
-* 右图：之后进入系统设置-通用-关于本机-证书信任设置（最下面）-将刚才的证书勾选信任
-* 返回Quantumult系列软件，应显示“证书已安装已信任”  
-<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/3.PNG" width="200">
-<img src="https://github.com/greenjerry/IrisMysteria/raw/master/img/4.PNG" width="200">
 
 ---
 ## 4、测试：
