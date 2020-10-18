@@ -19,6 +19,8 @@ iOS端汉化 （程序：greenjerry02）
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
+* [安卓汉化补丁下载地址](https://pan.baidu.com/s/1d2zQ4PvDf756WgrpCUQPyA#list/path=%2F) &ensp; 提取码：7z2v
+
 
 ### 注意事项：
 * 禁止直播、录播安装了本补丁的游戏视频。（除非得到汉化组允许）
