@@ -17,6 +17,7 @@ iOS端汉化 （程序：greenjerry02）
 * [iOS汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁使用说明)  
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
+* [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
 
 ### 注意事项：
 * 禁止直播、录播安装了本补丁的游戏视频。（除非得到汉化组允许）
@@ -33,4 +34,3 @@ iOS端汉化 （程序：greenjerry02）
 官方四格翻译贴：https://tieba.baidu.com/p/6462046884  
 汉化组B站账号：梦之圣礼汉化组（以后会上传汉化剧情录屏已上传0-3章）  
 汉化组B站账号管理：信息化xxh    MedicAg  
-
