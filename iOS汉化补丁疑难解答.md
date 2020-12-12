@@ -6,7 +6,7 @@ _联系方式：QQ 971921596，请注明iOS补丁求助，回应不一定及时_
 
 #### Q：是否需要租用（或搭建）ss/ssr/vmess服务器？  
 #### A：是，详细步骤建议自行Google，或者查阅以下内容，本文不会推荐任何服务提供商  
-https://github.com/DuyaoSS/SSR/issues/5  
+https://www.duyaoss.com  
 
 <br>
 
