@@ -14,6 +14,9 @@ https://pan.baidu.com/s/1U6o2QJZjOncmeZ5qs4NC3Q
 解压密码：Irismysteria  
 链接更新于2020.12.26  
 
+**Google Drive：（正在上传）**
+https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ
+
 **更多网盘正在上传**  
 
 ***
