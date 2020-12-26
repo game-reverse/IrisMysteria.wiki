@@ -20,6 +20,7 @@ iOS端汉化 （程序：greenjerry02）
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
 * [安卓汉化补丁下载地址](https://pan.baidu.com/s/1d2zQ4PvDf756WgrpCUQPyA#list/path=%2F) &ensp; 提取码：7z2v
+* [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/图片资源提取)
 
 
 ### 注意事项：
