@@ -2,6 +2,7 @@
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria/wiki
 ### 不定期更新，贴吧和本页将同步更新，最新更新：2020.12.26
+### 催更或想要其他资源，请帖吧回复
 
 ***
 
