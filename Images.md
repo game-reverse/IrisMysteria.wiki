@@ -8,8 +8,8 @@
 ### 下载地址：
 #### 如果链接失效请提issue或贴吧回复，会第一时间修复  
 **百度云**：  
-https://pan.baidu.com/s/1IyqJX-hfGeA3Rg5otBXYJg  
-提取码：whnc  
+正在修复  
+
 解压密码：Irismysteria  
 链接更新于2020.12.26  
 
