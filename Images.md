@@ -1,7 +1,7 @@
 # あいりすミスティリア！图片资源提取  
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria/wiki
-### 不定期更新，贴吧和本页将同步更新
+### 不定期更新，贴吧和本页将同步更新，最新更新：2020.12.20
 
 ***
 
