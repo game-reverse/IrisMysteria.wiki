@@ -1,7 +1,7 @@
 # あいりすミスティリア！图片资源提取  
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria/wiki
-### 不定期更新，贴吧和本页将同步更新，最新更新：2020.12.20
+### 不定期更新，贴吧和本页将同步更新，最新更新：2020.12.26
 
 ***
 
@@ -11,7 +11,7 @@
 https://pan.baidu.com/s/10Xg090MOmejiSvqwsA69RQ  
 提取码：x2is  
 解压密码：Irismysteria  
-更新于2020.12.26  
+链接更新于2020.12.26  
 
 **更多网盘请稍等**  
 
@@ -45,3 +45,4 @@ https://pan.baidu.com/s/10Xg090MOmejiSvqwsA69RQ
 2020.11.20更新：新增想饰100张  
 2020.12.04更新：新增bgm5首，mp3 320kbps  
 2020.12.20更新：新增立绘 9组，活动CG 22张，HCG 15张，Movie 10个  
+2020.12.26更新：新增立绘 3组，活动CG 12张，HCG 6张，Bgimage 5张
