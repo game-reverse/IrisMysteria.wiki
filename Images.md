@@ -10,7 +10,7 @@
 #### 如果链接失效请提issue或贴吧回复，会第一时间修复  
 **百度云（和谐严重失效不补，请尽量使用其他网盘）**：  
 https://pan.baidu.com/s/1U6o2QJZjOncmeZ5qs4NC3Q  
-提取码: ttye
+提取码: ttye  
 解压密码：Irismysteria  
 链接更新于2020.12.26  
 
