@@ -6,7 +6,7 @@
 ***
 
 ### 下载地址：
-
+#### 如果链接失效请提issue或贴吧回复，会第一时间修复  
 **百度云**：  
 https://pan.baidu.com/s/10Xg090MOmejiSvqwsA69RQ  
 提取码：x2is  
