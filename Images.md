@@ -23,6 +23,9 @@ https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft
 **OneDrive个人：**  
 https://1drv.ms/u/s!AtA7mQ1TlNg4gkeHKQACeaSKFlqh?e=nU0z3e  
 
+**MEGA：（正在上传）**  
+https://mega.nz/folder/beIgCL5Y#vMl_54NzQijZKduNBqlsMA  
+
 **更多网盘敬请期待**  
 
 ***
