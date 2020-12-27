@@ -8,10 +8,10 @@
 
 ### 下载地址：  
 **百度云（和谐严重失效不补，请尽量使用其他网盘）**：  
-https://pan.baidu.com/s/1U6o2QJZjOncmeZ5qs4NC3Q  
-提取码: ttye  
+https://pan.baidu.com/s/1D2cxgSRyYxhz3CZL1wpwWQ  
+提取码: mjpe  
 解压密码：Irismysteria  
-链接更新于2020.12.26  
+链接更新于2020.12.27  
 
 **Google Drive：**  
 https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ  
