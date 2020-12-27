@@ -14,7 +14,14 @@ https://pan.baidu.com/s/1U6o2QJZjOncmeZ5qs4NC3Q
 链接更新于2020.12.26  
 
 **Google Drive：（正在上传）**  
-https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ
+https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ  
+
+**OneDrive for Business：（正在上传）**  
+https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/Ei5jMua8QJRNjOsX39ZJitUBL37Q_PL_3j5EpLJSP4nsXQ?e=CwAkab  
+密码：Irismysteria  
+
+**OneDrive个人：（正在上传）**  
+https://1drv.ms/u/s!AtA7mQ1TlNg4gkeHKQACeaSKFlqh?e=nU0z3e  
 
 **更多网盘正在上传**  
 
