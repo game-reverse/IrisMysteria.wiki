@@ -8,15 +8,19 @@
 
 ### 下载地址：  
 **解压密码：Irismysteria**  
+
+**OneDrive世纪互联（国内服务器速度很快，不必挂代理）：**  
+https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/EsXXMVhxk11AkDleTP-BNasBTl_nCj73Bi7k5lve4CloGA?e=fELrBO  
+访问密码：Irismysteria  
   
-**百度云（和谐严重已失效，正尝试修复，请尽量使用其他网盘）**：  
+**百度云（和谐严重已失效，正尝试修复，请尽量使用其他网盘）：**  
 
 **Google Drive：**  
 https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ  
 
 **OneDrive for Business：**  
 https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/Ei5jMua8QJRNjOsX39ZJitUBL37Q_PL_3j5EpLJSP4nsXQ?e=CwAkab  
-密码：Irismysteria  
+访问密码：Irismysteria  
 
 **OneDrive个人：**  
 https://1drv.ms/u/s!AtA7mQ1TlNg4gkeHKQACeaSKFlqh?e=nU0z3e  
