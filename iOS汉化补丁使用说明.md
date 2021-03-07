@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult-imys
 
 ---
 ## 4、测试：
+* 先启动quantumult（x），里面必须已经有订阅或节点，如果之前用的shadowrocket（小火箭），请先把订阅链接拷贝至quantumult（x），不启动一定无法通过测试  
 * 进入Safari（或其他浏览器），输入  
 https://adweimk.cdn.aimia.dmmgames.com/12345678_9/assetbundle/iOS/scenarios/
 * 只要链接发生跳转（最终应跳转到rkyfxfex开头的链接）则测试通过，显示网页无法访问是正常现象
