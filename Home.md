@@ -22,7 +22,7 @@ iOS端汉化 （程序：greenjerry02）
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* [安卓汉化补丁下载地址](https://pan.baidu.com/s/1d2zQ4PvDf756WgrpCUQPyA#list/path=%2F) &ensp; 提取码：7z2v
+* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/EeOCnDa9GPJJt1xA1KeON5gBKfikd3dyfmlJ3WqQnMQ_TQ?e=IbTlup) &ensp;   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
