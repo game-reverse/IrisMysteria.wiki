@@ -65,3 +65,4 @@ https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A
 2021.01.21更新：新增Bgimage 1张，活动CG 10张，HCG 9张，立绘 5组，Movie 12个  
 2021.02.04更新：新增活动CG 11张，HCG 6张，立绘 2组，Movie 4个  
 2021.02.25更新：新增主线CG（13章） 44张，HCG 3张，立绘 3组，Movie 6个，Bgimage 3张，公会背景 71张，公会表情 80张  
+2021.04.01更新：新增活动CG 22张，HCG 15张，立绘 16组，Movie 11个，Bgimage 5张  
