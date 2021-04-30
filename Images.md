@@ -1,7 +1,7 @@
 # あいりすミスティリア！图片资源提取  
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria/wiki
-### 不定期更新，贴吧和本页将同步更新，最新更新：2021.04.01
+### 不定期更新，贴吧和本页将同步更新，最新更新：2021.04.30
 ### 催更或想要其他资源，请帖吧回复
 
 ***
@@ -66,3 +66,4 @@ https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A
 2021.02.04更新：新增活动CG 11张，HCG 6张，立绘 2组，Movie 4个  
 2021.02.25更新：新增主线CG（13章） 44张，HCG 3张，立绘 3组，Movie 6个，Bgimage 3张，公会背景 71张，公会表情 80张  
 2021.04.01更新：新增活动CG 22张，HCG 15张，立绘 16组，Movie 11个，Bgimage 5张  
+2021.04.30更新：新增活动CG 46张，HCG 12张，立绘 10组，Bgimage 35张  
