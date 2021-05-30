@@ -10,6 +10,7 @@
 * 2021.02.15：iOS版技能汉化已修复，请更新或修改quantumult(X)配置文件，并在 登陆界面 清空缓存重新加载  
 * 2021.02.15：安卓和网页版技能汉化暂不可用  
 * 2021.03.29：安卓字体和网页版内存溢出bug已解决，请清除缓存或覆盖安装本补丁  
+* 2021.05.30：unity版本更新导致的安卓字体bug已修复，请重新下载安装本补丁  
 
 ### v1.06更新内容：
 夜明联动剧情 （翻译：理科；校对：6子）  
@@ -31,7 +32,7 @@ iOS端汉化 （程序：greenjerry02）
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/EeOCnDa9GPJJt1xA1KeON5gBKfikd3dyfmlJ3WqQnMQ_TQ?e=IbTlup) &ensp;   
+* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/Ed3I8rCKQtJMjDZ1BsfdzbEBqiheZFixmf4-hV1AHr99Dw?e=HUAtbp) &ensp;   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
