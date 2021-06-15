@@ -1,27 +1,19 @@
-## 【梦之圣礼汉化组】爱丽丝圣礼剧情汉化补丁v1.06  
-### 汉化补丁最新版本：v1.06  &ensp;  首发于2020-09-07  &ensp;  最新更新于2021-03-29
-
-## 官方unity版本已于2020.05.27更新至2020.3.0f1，目前汉化补丁内容正常  
-## 已知本次更新带来字体行间距过大的问题，日后将修补  
+## 【梦之圣礼汉化组】爱丽丝圣礼剧情汉化补丁v1.07  
+### 汉化补丁最新版本：v1.07  &ensp;  首发于2021-06-15  &ensp;  最新更新于2021-06-15
 
 
-### v1.06更新日志
-* 2021.05.25：网页版技能汉化已修复，目前只有安卓版无法使用技能汉化补丁。已确认全平台出现文字行间距过大问题，正在修复  
-* 2021.02.15：iOS版技能汉化已修复，请更新或修改quantumult(X)配置文件，并在 登陆界面 清空缓存重新加载  
-* 2021.02.15：安卓和网页版技能汉化暂不可用  
-* 2021.03.29：安卓字体和网页版内存溢出bug已解决，请清除缓存或覆盖安装本补丁  
-* 2021.05.30：unity版本更新导致的安卓字体bug已修复，请重新下载安装本补丁  
+### v1.07更新日志  
 
 ### v1.06更新内容：
-夜明联动剧情 （翻译：理科；校对：6子）  
-iOS端汉化 （程序：greenjerry02）  
-字体文件更新，解决了1.05版安卓文字不显示的问题  
+没有剧情内容更新    
+所有补丁已使用官方2020.3.0f1版本unity重打包，减少版本号不对造成的未知错误  
+字体文件更新，解决了1.06版安卓文字不显示，各平台文字间距过大的问题  
 
 ### 补丁包含内容：  
 主线剧情除10.5和10.8章外全部  
 艾希莉（女骑士）好感剧情，莉迪亚（锤子妹）好感度剧情，兔子好感剧情  
 夜明联动剧情  
-大多数主动被动技能描述（不包括技能名）   
+大多数主动被动技能描述（不包括技能名，仅iOS和WebGL版有技能汉化）   
 
 ### 说明
 * 本补丁支持全平台（安卓、iOS、网页版）
@@ -32,7 +24,7 @@ iOS端汉化 （程序：greenjerry02）
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/Ed3I8rCKQtJMjDZ1BsfdzbEBqiheZFixmf4-hV1AHr99Dw?e=HUAtbp) &ensp;   
+* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/ETO0g54dNVxCoBW1bzFzwd8BQCGdscb2eS0Cofh3ktcoWA?e=uPEt0m) &ensp;   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
