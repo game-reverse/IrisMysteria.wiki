@@ -25,7 +25,7 @@ https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_
 **Google Drive：**  
 https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ  
 
-**OneDrive for Business：**  
+**OneDrive for Business：（国外，国内下载需要代理）**  
 https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/Ei5jMua8QJRNjOsX39ZJitUBL37Q_PL_3j5EpLJSP4nsXQ?e=CwAkab  
 访问密码：Irismysteria  
 
