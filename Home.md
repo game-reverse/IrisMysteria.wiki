@@ -25,7 +25,7 @@
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* [安卓汉化补丁下载地址](https://panvvip-my.sharepoint.cn/:u:/g/personal/vip20_panvvip_partner_onmschina_cn/ETO0g54dNVxCoBW1bzFzwd8BQCGdscb2eS0Cofh3ktcoWA?e=uPEt0m) &ensp;   
+* [安卓汉化补丁下载地址](https://imys.beaa.cn/imys-androidv1.07.zip) &ensp;   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
