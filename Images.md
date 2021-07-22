@@ -17,15 +17,19 @@
 **所有rar（不包括HCG）均已打至少3%恢复记录，如有损坏请先自行修复**  
 **解压密码：Irismysteria**  
 
-**OneDrive世纪互联（推荐，国内服务器速度很快，不必挂代理）：**  
-注意：链接已失效，请先使用国外网盘，或者贴吧留言或私信联系方式  
+**OneDrive世纪互联（国内服务器速度很快，不必挂代理）：**  
+https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/EsXXMVhxk11AkDleTP-BNasB5nvtndJG5XrThsmvsCUL5A?email=receive_code%40protonmail.com&e=cp5YTC  
 
-https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/EsXXMVhxk11AkDleTP-BNasB5nvtndJG5XrThsmvsCUL5A?email=receive_code%40protonmail.com&e=cp5YTC
+打开后点击发送验证码，随后打开新标签页输入https://mail.protonmail.com/login  
+并用以下公用账户登录，理论上不需要二次验证  
+账户名：receive_code  
+密码：abc123456  
+登陆后检查最新邮件，将验证码填入OneDrive页面里，即可访问与下载  
+以上方法不保证长期可行，如有问题请提issue或在贴吧发布页指出
 
 
-~~https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/EsXXMVhxk11AkDleTP-BNasBTl_nCj73Bi7k5lve4CloGA?e=fELrBO~~   
-访问密码：Irismysteria  
-  
+**阿里网盘（暂不支持分享压缩包，功能更新后将会使用）**  
+
 **百度云（和谐严重已失效，正尝试修复，请尽量使用其他网盘）：**  
 
 **Google Drive：**  
