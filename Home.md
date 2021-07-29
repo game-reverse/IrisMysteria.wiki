@@ -1,7 +1,8 @@
 ## 【梦之圣礼汉化组】爱丽丝圣礼剧情汉化补丁v1.08  
 ### 汉化补丁最新版本：v1.08  &ensp;  首发于2021-07-29  &ensp;  最新更新于2021-07-15
 
-## 注意：安卓版已能正常使用，请重新配置，iOS和WebGL版请先用机翻补丁（已完全包含本补丁内容），web版插件稍后将能正常使用
+## 注意：安卓版已能正常使用，请重新配置，字体文件路径有较大变化
+## 注意：iOS和WebGL版请先用机翻补丁（已完全包含本补丁内容），web版插件稍后将能正常使用
 https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki
 
 ### v1.08更新日志  
@@ -26,7 +27,7 @@ https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* [安卓汉化补丁下载地址](https://imys.beaa.cn/imys-androidv1.07.zip) &ensp;   
+* [安卓汉化补丁下载地址](https://imys.beaa.cn/imys-androidv1.08.zip) &ensp;   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
