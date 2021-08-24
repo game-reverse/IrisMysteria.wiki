@@ -25,6 +25,8 @@ _如果此步骤失败，有可能提示“MitM所需证书未安装，链接已
 
 ---
 ## 3. 添加配置链接
+### 注意：如果想要获得全文本的汉化，请使用如下发布页的订阅链接  
+* https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/iOS汉化补丁配置教程
 ### Quantumult X（左图）：  
 点击右下角图标，启用“重写”和“MitM”，在“重写”的“引用”处填入链接：  
 https://raw.githubusercontent.com/greenjerry/IrisMysteria/master/quantumult_X-imys.conf  
