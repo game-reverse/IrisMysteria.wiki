@@ -3,7 +3,7 @@
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria/wiki
 ### 不定期更新，贴吧和本页将同步更新，最新更新：2021.09.18   
 ### 催更或想要其他资源，请帖吧回复  
-### 最新更新内容：新增近两个月的全部图片，总计主线CG15章 44张，活动CG 18张，HCG 15张，立绘 10组，Bgimage 3张，Movie 20个  
+### 最新更新内容：新增近两个月的全部图片，以及三周年纪念壁纸，总计主线CG15章 44张，活动CG 18张，HCG 15张，立绘 10组，Bgimage 3张，Movie 20个  
 
 ***
 
@@ -87,4 +87,4 @@ https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A
 2021.06.11更新：新增活动CG 58张，HCG 18张，立绘 9组，Bgimage 8张，Movie 62个（包括新的萌技动画），追加立绘 4张，Bgimage 1张，BGM 6首 
 2021.06.24更新：新增活动CG 14张，HCG 9张，主线CG（14章） 46张，立绘 9组  
 2021.07.21更新：新增活动CG 50张，HCG 15张，立绘 9组，Bgimage 7张，Movie 17个  
-2021.09.18更新：新增主线15章CG 44张，活动CG 18张，HCG 15张，立绘 10组，Bgimage 3张，Movie 20个  
+2021.09.18更新：新增三周年纪念壁纸，主线15章CG 44张，活动CG 18张，HCG 15张，立绘 10组，Bgimage 3张，Movie 20个  
