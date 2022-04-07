@@ -33,7 +33,7 @@
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 * [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
 * [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
-* 请点击此链接下载-->[安卓汉化补丁下载地址](https://imys.beaa.cn/imys-androidv1.08.zip) &ensp;<--请点击此链接下载   
+* 请点击此链接下载-->[安卓汉化补丁下载地址](https://imys.xdrv.cn/imys-androidv1.08.zip) &ensp;<--请点击此链接下载   
 * [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
 
 
