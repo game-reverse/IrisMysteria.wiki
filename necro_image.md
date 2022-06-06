@@ -39,7 +39,7 @@ https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_
 
 ### 2、OneDrive for Business（国外，国内下载可能需要代理）
 
-https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/EjngACmIQuBAjQxW6EsgSPwBMZRW6nEtsyTlGVM8uZWA-g?e=JaE1IP
+https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/EjngACmIQuBAjQxW6EsgSPwBMZRW6nEtsyTlGVM8uZWA-g?e=JaE1IP  
 访问密码necroSM
 
 ### 3、OneDrive 个人版（国外，国内下载可能需要代理）
