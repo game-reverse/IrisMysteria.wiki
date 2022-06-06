@@ -43,7 +43,8 @@ https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft
 访问密码：Irismysteria  
 
 **OneDrive个人：**  
-https://1drv.ms/u/s!AtA7mQ1TlNg4gkeHKQACeaSKFlqh?e=nU0z3e  
+https://1drv.ms/u/s!AtA7mQ1TlNg4hGMOwzSVoUVINhIl?e=JK9dyu  
+访问密码：Irismysteria  
 
 **MEGA：**  
 https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A  
