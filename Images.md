@@ -2,9 +2,9 @@
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria-Translate/wiki
 ### 凍京NECRO SUICIDE MISSION完全解包：https://github.com/greenjerry/IrisMysteria/wiki/necro_image
-### 不定期更新，贴吧和本页将同步更新，最新更新：2022.04.29   
+### 不定期更新，贴吧和本页将同步更新，最新更新：2022.06.24   
 ### 催更或想要其他资源，请帖吧回复  
-### 最新更新内容：新增前一个月的全部图片，包括新角色全部图片，总计新增活动CG 44张，HCG 15张，立绘 10组  
+### 最新更新内容：新增前两个月的全部图片，包括新角色全部图片，总计新增Bgimage 7张，活动CG 72张，HCG 27张，立绘 14组  
 ***
 
 ### 额外内容：
@@ -97,4 +97,5 @@ https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A
 2021.12.29更新：新增活动CG 46张，HCG 21张，立绘 9组，Bgimage 4张  
 2022.02.10更新：新增主线CG 49张，活动CG 12张，HCG 12张，立绘 16组，背景图 12张  
 2022.03.26更新：新增活动CG 38张，HCG 15张，立绘 7组   
-2022.04.29更新：新增活动CG 44张，HCG 15张，立绘 10组   
+2022.04.29更新：新增活动CG 44张，HCG 15张，立绘 10组  
+2022.06.24更新：新增Bgimage 7张，活动CG 72张，HCG 27张，立绘 14组   
