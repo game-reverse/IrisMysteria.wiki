@@ -21,7 +21,7 @@
 
 ### 1、OneDrive世纪互联（国内服务器速度很快，不必挂代理）
 
-正在上传请稍候
+https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/Eg1gtpuGwZBCvpNriObSA9MBSI7wN1-neTku_pKTqg11Sg?email=receive_code%40protonmail.com&e=gBQJZC  
 
 打开后点击发送验证码，随后打开新标签页输入https://mail.protonmail.com/login  
 并用以下公用账户登录，理论上不需要二次验证  
