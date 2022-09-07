@@ -42,7 +42,8 @@ https://1drv.ms/u/s!AtA7mQ1TlNg4hyhYkjegjFARAYQo?e=AcGQBB
 ### 1、Spine用法
 
 *   Spine模型所需文件是model目录里的无拓展名文件（实际为json格式），.atlas文件和.png贴图
-*   加载模型的方式1：使用Live2dViewerEX搭配上DLC（Spine支持），可以在Steam购买，建议支持正版
-*   加载模型的方式2：使用Spine官方编辑器，试用版由于不能自由调节安装版本，不确定能否成功加载，建议支持正版
-*   加载模型的方式3：使用Unity搭配Spine的SDK导入模型（根据SDK的使用协议，只有购买了Spine编辑器的才可使用，建议支持正版）
+*   加载模型的方式1（强烈推荐）：使用一个开源项目[Hime-Display](https://github.com/TSKI433/hime-display)，不仅支持spine，而且支持live2d、MMD、VRoid，功能非常齐全  
+*   加载模型的方式2：使用Live2dViewerEX搭配上DLC（Spine支持），可以在Steam购买，建议支持正版
+*   加载模型的方式3：使用Spine官方编辑器，试用版由于不能自由调节安装版本，不确定能否成功加载，建议支持正版
+*   加载模型的方式4：使用Unity搭配Spine的SDK导入模型（根据SDK的使用协议，只有购买了Spine编辑器的才可使用，建议支持正版）
 *   此外还有Skeleton viewer等工具，未测试
