@@ -2,9 +2,9 @@
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
 ### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria-Translate/wiki
 ### 凍京NECRO SUICIDE MISSION完全解包：https://github.com/greenjerry/IrisMysteria/wiki/necro_image
-### 不定期更新，贴吧和本页将同步更新，最新更新：2022.09.12     
+### 不定期更新，贴吧和本页将同步更新，最新更新：2023.06.26     
 ### 催更或想要其他资源，请帖吧回复  
-### 最新更新内容：新增前三个月的全部图片，包括联动、主线、UR全部图片，其中UR立绘新增带背景的版本，总计新增Bgimage 11张，活动CG 89张，HCG 33张，主线CG 48张，立绘 14组  
+### 最新更新内容：新增前九个月的全部图片，包括联动、主线、UR全部图片，其中UR立绘新增带背景的版本，总计新增Bgimage 20张，活动CG 150张，HCG 109张，主线CG 124张，立绘 65组  
 ***
 
 ### 额外内容：
@@ -19,7 +19,7 @@
 ### 下载地址： 
 **所有rar（不包括HCG）均已打至少3%恢复记录，如有损坏请先自行修复**  
 **解压密码：Irismysteria**  
-
+<!--
 **OneDrive世纪互联（国内服务器速度很快，不必挂代理）：**  
 https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_cn/EsXXMVhxk11AkDleTP-BNasB5nvtndJG5XrThsmvsCUL5A?email=receive_code%40protonmail.com&e=cp5YTC  
 
@@ -29,7 +29,7 @@ https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_
 密码：abc123456  
 登陆后检查最新邮件，将验证码填入OneDrive页面里，即可访问与下载  
 以上方法不保证长期可行，如有问题请提issue或在贴吧发布页指出
-
+-->
 
 **阿里网盘（暂不支持分享压缩包，功能更新后将会使用）**  
 
@@ -37,11 +37,11 @@ https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_
 
 **Google Drive：**  
 https://drive.google.com/drive/folders/1HNODrK5GTDXkimANf6QgauuD3uCqaRxZ  
-
+<!--
 **OneDrive for Business：（国外，国内下载需要代理）**  
 https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/Ei5jMua8QJRNjOsX39ZJitUBL37Q_PL_3j5EpLJSP4nsXQ?e=CwAkab  
 访问密码：Irismysteria  
-
+-->
 **OneDrive个人：**  
 https://1drv.ms/u/s!AtA7mQ1TlNg4hGMOwzSVoUVINhIl?e=JK9dyu  
 访问密码：Irismysteria  
@@ -100,3 +100,4 @@ https://mega.nz/folder/OH5wCIDB#WHqCc1N9i4yLVCD3m4_E3A
 2022.04.29更新：新增活动CG 44张，HCG 15张，立绘 10组  
 2022.06.24更新：新增Bgimage 13张，活动CG 72张，HCG 27张，立绘 19组   
 2022.09.12更新：新增Bgimage 11张，活动CG 89张，HCG 33张，主线CG 48张，立绘 14组  
+2023.06.26更新：新增Bgimage 20张，活动CG 150张，HCG 109张，主线CG 124张，立绘 65组  
