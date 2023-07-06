@@ -1,7 +1,7 @@
 # あいりすミスティリア！图片资源提取  
 ### 贴吧地址：https://tieba.baidu.com/p/6612231611
-### 汉化补丁地址：https://github.com/greenjerry/IrisMysteria-Translate/wiki
-### 凍京NECRO SUICIDE MISSION完全解包：https://github.com/greenjerry/IrisMysteria/wiki/necro_image
+### 汉化补丁地址：https://github.com/game-reverse/IrisMysteria-Translate/wiki
+### 凍京NECRO SUICIDE MISSION完全解包：https://github.com/game-reverse/IrisMysteria/wiki/necro_image
 ### 不定期更新，贴吧和本页将同步更新，最新更新：2023.06.26     
 ### 催更或想要其他资源，请帖吧回复  
 ### 最新更新内容：新增前九个月的全部图片，包括联动、主线、UR全部图片，其中UR立绘新增带背景的版本，总计新增Bgimage 20张，活动CG 150张，HCG 109张，主线CG 124张，立绘 65组，Movie 186个  
