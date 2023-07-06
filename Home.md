@@ -1,7 +1,7 @@
 ## 【梦之圣礼汉化组】爱丽丝圣礼剧情汉化补丁v1.08  
 
 ## 注意：本补丁停止更新维护，请使用如下新汉化补丁，图片资源分享一切正常  
-* https://github.com/greenjerry/IrisMysteria-Translate/wiki
+* https://github.com/game-reverse/IrisMysteria-Translate/wiki
 ### 本补丁所有内容已被新汉化补丁包含，额外内容使用台服翻译  
 ***
 ***
@@ -29,12 +29,12 @@
 * iOS和网页版会自动更新，只需配置一次，安卓版每次更新需重新配置补丁，更新信息会同步更新在这里和“爱丽丝圣礼”贴吧
 
 ### 配置教程：
-* [iOS汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁使用说明)  
-* [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
-* [安卓汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/安卓汉化补丁使用说明)
-* [网页汉化补丁使用说明及疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/网页汉化补丁使用说明)
+* [iOS汉化补丁使用说明](https://github.com/game-reverse/IrisMysteria/wiki/iOS汉化补丁使用说明)  
+* [iOS汉化补丁疑难解答](https://github.com/game-reverse/IrisMysteria/wiki/iOS汉化补丁疑难解答)
+* [安卓汉化补丁使用说明及疑难解答](https://github.com/game-reverse/IrisMysteria/wiki/安卓汉化补丁使用说明)
+* [网页汉化补丁使用说明及疑难解答](https://github.com/game-reverse/IrisMysteria/wiki/网页汉化补丁使用说明)
 * 请点击此链接下载-->[安卓汉化补丁下载地址](https://imys.xdrv.cn/imys-androidv1.08.zip) &ensp;<--请点击此链接下载   
-* [图片视频资源提取发布页](https://github.com/greenjerry/IrisMysteria/wiki/Images)
+* [图片视频资源提取发布页](https://github.com/game-reverse/IrisMysteria/wiki/Images)
 
 
 ### 注意事项：
