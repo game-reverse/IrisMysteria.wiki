@@ -35,8 +35,7 @@ https://panvvip-my.sharepoint.cn/:f:/g/personal/vip20_panvvip_partner_onmschina_
 登陆后检查最新邮件（或者垃圾邮件），将验证码填入OneDrive页面里，即可访问与下载  
 
 ### 2、OneDrive for Business（国外，国内下载可能需要代理）
-https://greenjerry-my.sharepoint.com/:f:/g/personal/admin_greenjerry_onmicrosoft_com/EtrUMzYRJEVNoNF52-RwdSUBcT4R-X0Tzqn1J3_Cwu8A-A?e=ge1nfz  
-访问密码aria   
+已失效  
 
 ### 3、OneDrive 个人版（国外，国内下载可能需要代理）
 https://1drv.ms/u/s!AtA7mQ1TlNg4hzdpzKR6xGgYAlXk?e=n4e9sF   
