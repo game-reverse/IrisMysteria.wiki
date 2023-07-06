@@ -4,7 +4,7 @@
 
 由于游戏将于2022.06.30关服，如无新内容更新，本项目将为最完全版  
 
-あいりすミスティリア！图片资源提取：https://github.com/greenjerry/IrisMysteria/wiki/Images
+あいりすミスティリア！图片资源提取：https://github.com/game-reverse/IrisMysteria/wiki/Images
 
 ## 一、包含内容
 
